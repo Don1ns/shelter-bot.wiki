@@ -1,1 +1,1 @@
-(https://ltdfoto.ru/image/ifmgQZ)
+![](https://ibb.co/9cF0fWV)
