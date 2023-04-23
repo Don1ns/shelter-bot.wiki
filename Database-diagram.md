@@ -1,1 +1,1 @@
-[url=https://imgbb.com/][img]https://i.ibb.co/q7t84pW/image.png[/img][/url]
+![](https://ibb.co/9cF0fWV)
