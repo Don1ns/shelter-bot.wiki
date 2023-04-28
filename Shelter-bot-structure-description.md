@@ -41,3 +41,28 @@
 
 Данные классы предназначены для непосредственной обработки запросов от клиента и возвращения результатов. 
 
+## Классы **Exception**
+* CatNotFoundException
+* DogNotFoundException
+* СatOwnersNotFoundException
+* СatOwnersNotFoundException
+* ReportDataNotFoundException
+
+Данные классы выбрасывают исключение NotFoundException в случае отсутствия запрашиваемой сущности в БД. 
+
+
+
+## **Конфигурационный класс**
+* TelegramBotConfiguration - содержит токен телеграм бота
+
+## **Классы констант**
+* ButtonCommand - перечисление, в котором хранятся константы текстовых сообщений для работы с клавиатурой.
+* ShelterType - перечисление типов приюта
+
+## **Класс Keyboard**
+* Keyboard - предназначен для отображения меню для пользователя в виде клавиатуры.
+
+## **Класс TelegramBotUpdateListener**
+* TelegramBotUpdateListener - предназначен для обработки сообщений.
+
+
